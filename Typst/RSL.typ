@@ -570,7 +570,7 @@ En la @grafica-3 se muestra la proporción de artículos que presentan una propu
     [#cite(<vanheesch2026remainhumansoftwarearchitecture>, form: "prose")], [Resalta la importancia que tiene la especificación previo a la implementación por parte de agentes de IA, puesto que la calidad de la salida es directamente proporcional a la precisión de la entrada especificada. Así lo han reportado participantes en encuestas. También señala que algunos usuarios prefieren implementar algunas características de manera independiente para que el agente aprenda de manera más rápida el estilo del código.],
 
     [#cite(<11575292>, form: "prose")], [
-      Método de Attribute Driven Design: utiliza el método de arquitectura Architecture-Driven Design (ADD), esto es descomponer el diseño arquitectónico en pasos secuenciales para generar artefactos intermedios en el proceso.
+      Método de Attribute Driven Design: utiliza el método de arquitectura Attribute-Driven Design (ADD), esto es descomponer el diseño arquitectónico en pasos secuenciales para generar artefactos intermedios en el proceso.
 
       Definición de rol: configurar el perfil del LLM como arquitecto sénior que justifica cada propuesta por atributo de calidad, así como la evaluación de ventajas y desventajas.
 
