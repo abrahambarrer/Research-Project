@@ -153,15 +153,13 @@
 
 La integración de agentes de codificación y modelos de inteligencia artificial generativa transformó la forma en que se planifican, diseñan, construyen y validan los proyectos de software. Ante este cambio de paradigma, resulta necesario reconocer las prácticas, metodologías y competencias que se requieren de los ingenieros de software, así como los criterios que deben orientar su formación académica. El objetivo de la investigación consiste en analizar las prácticas de diseño arquitectónico, las dinámicas de comunicación y colaboración, las metodologías de trabajo, la estructura del ciclo de vida y las prácticas de validación de la calidad en el desarrollo de software asistido por IA.
 
-El estudio tiene un enfoque descriptivo, cualitativo, no experimental y de temporalidad transversal. Se empleó la técnica de Revisión Sistemática de la Literatura (RSL), conforme a las directrices de Kitchenham y Charters. Se aplicaron cinco cadenas de búsqueda, una por cada pregunta de investigación, en las bases de datos IEEE, ACM Digital Library, Scopus, ScienceDirect y arXiv, para el periodo 2020-2026. De 58,055 registros recuperados, un proceso de selección en tres etapas con criterios de inclusión y exclusión permitió identificar 30 estudios, cuya calidad se evaluó mediante un cuestionario de 12 preguntas.
+El estudio tiene un enfoque descriptivo, cualitativo, no experimental y de temporalidad transversal. Se empleó la técnica de Revisión Sistemática de la Literatura (RSL), conforme a las directrices de Kitchenham y Charters. Se aplicaron cinco cadenas de búsqueda, una por cada pregunta de investigación, en las bases de datos IEEE, ACM Digital Library, Scopus, ScienceDirect y arXiv, para el periodo 2020-2026. De 58,055 registros recuperados, un proceso de selección en tres etapas con criterios de inclusión y exclusión permitió identificar 30 estudios, cuya calidad se evaluó mediante un cuestionario de 12 preguntas para una selección final de 20 artículos.
 
 Los hallazgos indican que la IA actúa como facilitador del diseño de alto nivel, siempre que el ingeniero guíe el proceso y especifique con precisión. Metodologías emergentes como Command Coding, CICAP y Specification-Driven Development han reducido el tiempo de desarrollo en hasta 60%. El ciclo de vida se extiende hacia una etapa previa de ideación y se apoya en la IA en cada fase. Los equipos tienden a reducirse y a delegar las tareas rutinarias a la IA, y la calidad del código se asegura mediante una validación en múltiples capas.
 
 = Palabras clave
 
-Es un conjunto de 3 a 4 palabras relacionadas con el contenido del anteproyecto,
-que sirven para facilitar la búsqueda por parte de otros investigadores.
-
+Software Engineering, Artificial Intelligence, Vibe Coding, Software Architecture, Soft Skills, Agile Methodology, Software Development Life Cycle, AI-Generated Code, Code Quality
 // ==========================================
 // ENCENDEMOS LA NUMERACIÓN PARA EL RESTO DEL TEXTO
 // ==========================================
@@ -199,25 +197,25 @@ de replantear los principios actuales de la disciplina. Este trabajo pretende de
 
 #set enum(numbering: "1.1.", full: true)
 
-1. Competencias técnicas actuales que exige la industria del software.
-  1. Herramientas de desarrollo de IA: GitHub Copilot y otros agentes.
-  2. Generación de arquitectura de software con el uso de inteligencia artificial.
-  3. Prácticas de desarrollo de software seguro con inteligencia artificial
+1. Antecedentes y avances de la integración de IA en el desarrollo de software
+  1. Antecedentes de la IA.
+  2. Generación de código con modelos de lenguaje,
+  3. Agentes autónomos y vibe coding.
+  4. Panorama actual de la adopción y tendencias del uso de IA en la industria del software.
+  5. Riesgos y limitaciones del desarrollo asistido por IA. 
 2. Habilidades blandas en el desarrollo de software.
-  1. Ingeniería de prompts para la claridad en el desarrollo
-  2. Colaboración en el desarrollo de software con IA
-  3. Desarrollo del pensamiento crítico con asistentes de desarrollo
-  4. Empatía con stakeholders en las decisiones de desarrollo de software
-3. Metodologías modernas de desarrollo con inteligencia artificial.
-  1. Metodologías ágiles potenciadas con agentes de IA.
-  2. Ingeniería de requisitos dirigida por IA.
-  3. Pruebas de Software dirigidas por IA.
-  4. Cambios en los roles de trabajo en el ciclo de vida de software.
-  5. AIOps para las operaciones de construcción de software
-4. Marco actual de la educación de Ingeniería de Software.
-  1. Currículums para el aprendizaje de desarrollo de software dirigido por IA
-  2. Aprendizaje del pensamiento computacional con IA.
-  3. Enseñanza del ciclo de vida del software con IA
+  1. Ingeniería de prompts efectiva para el desarrollo de software.
+  2. Trabajo colaborativo en el desarrollo de software con IA.
+  3. Desarrollo del pensamiento crítico con asistentes de desarrollo.
+3. Marco actual del proceso de desarrollo de software y competencias técnicas impulsados por IA.
+  1. Ingeniería de requisitos dirigida por IA.
+  2. Metodologías ágiles potenciadas con agentes de IA.
+  3. Cambios en los roles de trabajo en el ciclo de vida de software.
+  4. Generación de arquitectura de software con el uso de IA.
+  5. Prácticas de desarrollo de software seguro con IA.
+  6. Pruebas de Software dirigidas por IA.
+  7. Validación del código generado por IA 
+
 
 = Antecedentes de investigación y del contexto
 
@@ -227,23 +225,23 @@ de replantear los principios actuales de la disciplina. Este trabajo pretende de
 
 == Pregunta de investigación
 
-+ ¿Cuáles son las habilidades y conocimientos técnicos que adquieren mayor importancia cuando la generación de código es impulsada principalmente por IA?
-+ ¿Qué habilidades blandas cobran relevancia en los nuevos entornos de desarrollo asistidos por IA?
-+ Si el desarrollo se lleva a cabo con el uso de agentes de IA, ¿cuáles son las metodologías de trabajo y procesos ideales para optimizar el desarrollo?
-+ ¿Cuál es el enfoque actual en la formación académica de los estudiantes y profesionales de ingeniería de software que contempla la integración de agentes de codificación?
++ ¿Cómo se estructuran las etapas del ciclo de vida de software con la integración de IA generativa?
++ Si el desarrollo se lleva a cabo con el uso de IA generativa, ¿cuáles son las metodologías de trabajo que resultan más efectivos para optimizar el desarrollo de software?
++ ¿Cuáles son las prácticas de los ingenieros de software en el diseño arquitectónico de sistemas cuando el proceso de desarrollo es dirigido por IA generativa? 
++ ¿De qué manera la integración de la IA generativa influye en la comunicación, el pensamiento crítico y la colaboración en los equipos de desarrollo de software?
++ ¿Qué prácticas de validación y aseguramiento de la calidad emplean los ingenieros de software para mitigar los riesgos del código generado por agentes de IA? 
 
 == Objetivo General
 
-Analizar los conocimientos, tecnologías, competencias y criterios de formación académica que
-requieren los ingenieros de software ante la tendencia de integrar agentes autónomos
-de inteligencia artificial en el desarrollo de software.
+Analizar los conocimientos, tecnologías, competencias y criterios de formación académica que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
 
 == Objetivos Específicos
 
-+ Identificar las habilidades técnicas y tecnologías que son relevantes para los ingenieros de software cuando la generación de código es impulsada principalmente por IA.
-+ Examinar las habilidades blandas de los ingenieros de software en un contexto de menor codificación manual debido al desarrollo asistido por IA.
++ Analizar cómo se estructuran las etapas del ciclo de vida del software en los modelos que integran IA.
 + Determinar las metodologías de trabajo y procesos que optimizan los recursos de un proyecto de desarrollo de software mediante la orquestación de agentes de IA.
-+ Definir criterios que orienten la formación académica de estudiantes y profesionales en el estudio de la ingeniería de software frente al cambio de metodologías de trabajo con IA.
++ Identificar las prácticas actuales de diseño de arquitectura y desarrollo de sistemas de los ingenieros de software potenciadas con el uso de IA.
++ Examinar la comunicación, pensamiento crítico y trabajo colaborativo de los ingenieros de software en un contexto de trabajo asistido por IA.
++ Identificar las prácticas de validación y aseguramiento de la calidad que emplean los ingenieros de software para mitigar los riesgos del código generado por agentes de IA. 
 
 == Hipótesis
 
@@ -269,8 +267,6 @@ El estudio tiene un enfoque descriptivo cuyo objeto de estudio son las tendencia
 
 La técnica seleccionada fue la Revisión Sistemática de la Literatura (RSL), desarrollada bajo las directrices metodológicas de Kitchenham y Charters. Esta técnica se eligió porque ofrece un procedimiento explícito, replicable y auditable para identificar, filtrar y sintetizar la evidencia científica disponible sobre un tema. Dado que la integración de la IA en la ingeniería de software es un campo reciente y con una producción de literatura acelerada, la RSL permite delimitar qué se ha estudiado, con qué rigor y con qué resultados, sin depender de la selección arbitraria de fuentes. 
 
-Dado que la investigación se basa en la revisión documental, los sujetos de estudio son publicaciones científicas. La población se conformó por la literatura indexada en cinco bases de datos: IEEE Xplore, ACM Digital Library, Scopus, ScienceDirect y arXiv. IEEE y ACM concentran gran parte de la producción especializada en ingeniería de software y ciencias de la computación. Scopus y ScienceDirect son de enfoque multidisciplinar y revistas arbitradas, mientras que arXiv permite acceder a versiones preliminares de artículos. Esto es relevante porque los marcos de trabajo con IA son tan nuevos que parte de la evidencia aún no pasa por los ciclos habituales de publicación.
-
 El proceso inició con la formulación de cinco preguntas de investigación, a partir de las cuales se definieron cinco cadenas de búsqueda en los siguientes ámbitos de desarrollo con IA: etapas del ciclo de vida, metodologías de trabajo con inteligencia artificial, diseño arquitectónico, dinámicas de colaboración, comunicación y pensamiento crítico y validación de la calidad del código generado con IA. Cada cadena combinó términos relativos a la ingeniería de software, a la IA generativa y al aspecto específico de interés. Se adaptó la sintaxis de búsqueda a cada base de datos y se limitó el periodo de publicación a 2020-2026.
 
 Los resultados se depuraron en tres etapas. En la primera se aplicaron criterios formales (periodo de publicación, idioma y acceso completo al documento). En la segunda se revisaron el título y el resumen y se descartaron los estudios ajenos al área de ingeniería o computación, así como las presentaciones y los reportes técnicos. En la tercera se leyó el contenido completo y se eliminaron duplicados para únicamente los estudios que respondían al menos una pregunta de investigación. De los 58,055 registros recuperados, 13,097 superaron la primera etapa, 501 la segunda y 30 la tercera.
@@ -279,7 +275,19 @@ Los instrumentos empleados fueron las cadenas de búsqueda, la tabla de criterio
 
 Para el análisis de los datos se elaboraron tablas de síntesis por pregunta de investigación y figuras descriptivas sobre la distribución de los estudios por año, el tipo de investigación y la proporción de estudios que proponen marcos de trabajo. Estas permitieron contrastar los hallazgos de cada fuente y derivar las conclusiones.
 
+= Unidades de análisis: población y muestra
+
+La investigación se basa en la revisión documental de publicaciones científicas. La población se conformó por la literatura indexada en cinco bases de datos: IEEE Xplore, ACM Digital Library, Scopus, ScienceDirect y arXiv. IEEE y ACM concentran gran parte de la producción especializada en ingeniería de software y ciencias de la computación. Scopus y ScienceDirect aportan cobertura multidisciplinaria y revistas arbitradas, mientras que arXiv permite acceder a versiones preliminares de artículos. Esto es relevante porque los marcos de trabajo con IA son nuevos que parte de la evidencia aún no se encuentran en estado de publicación.
+
+La muestra se obtuvo mediante un muestreo por criterio, ya que los estudios se seleccionaron según su relación para las preguntas de investigación. Tras aplicar los criterios de inclusión y exclusión en tres etapas y la evaluación de calidad, la selección final fue de 20 estudios. Por base de datos, arXiv aportó 6, ACM 6, Scopus 4, IEEE 3 y ScienceDirect 1.
+
+= Cronograma de la investigación
+
 // Referencias
 #pagebreak()
 
 #bibliography("../references.bib", style: "apa")
+
+#set heading(numbering: none)
+
+= Anexos
