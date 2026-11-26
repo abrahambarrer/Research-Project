@@ -143,7 +143,7 @@
   afiliacion: "Facultad de Contaduría y Administración, Universidad Veracruzana",
   curso: "Proyecto Guiado",
   instructor: "Dra. Ma. Teresa de la Luz Sainz Barajas",
-  fecha: "16 de septiembre de 2026",
+  fecha: "26 de noviembre de 2026",
 )
 
 // Primeros títulos sin numeración
@@ -191,31 +191,160 @@ Frente a esta situación, quienes ignoran el uso de la inteligencia artificial s
 A partir de esta transición del desarrollo tradicional hacia un modelo fundamentado en
 la orquestación mediante agentes autónomos de inteligencia artificial, surge la necesidad
 de replantear los principios actuales de la disciplina. Este trabajo pretende determinar cuáles son las metodologías, prácticas de ingeniería de software y dinámicas de colaboración, comunicación y pensamiento crítico que garantizen la efectividad operativa del desarrollo.
+
 #pagebreak()
 
 = Revisión teórica
 
 #set enum(numbering: "1.1.", full: true)
 
-1. Antecedentes y avances de la integración de IA en el desarrollo de software
-  1. Antecedentes de la IA.
-  2. Generación de código con modelos de lenguaje,
-  3. Agentes autónomos y vibe coding.
-  4. Panorama actual de la adopción y tendencias del uso de IA en la industria del software.
-  5. Riesgos y limitaciones del desarrollo asistido por IA. 
-2. Habilidades blandas en el desarrollo de software.
-  1. Ingeniería de prompts efectiva para el desarrollo de software.
-  2. Trabajo colaborativo en el desarrollo de software con IA.
-  3. Desarrollo del pensamiento crítico con asistentes de desarrollo.
-3. Marco actual del proceso de desarrollo de software y competencias técnicas impulsados por IA.
-  1. Ingeniería de requisitos dirigida por IA.
-  2. Metodologías ágiles potenciadas con agentes de IA.
-  3. Cambios en los roles de trabajo en el ciclo de vida de software.
-  4. Generación de arquitectura de software con el uso de IA.
-  5. Prácticas de desarrollo de software seguro con IA.
-  6. Pruebas de Software dirigidas por IA.
-  7. Validación del código generado por IA 
+En este apartado se reúne el contexto del problema y el abordamiento de los resultados de la investigación.
 
+== Antecedentes y avances de la integración de IA en el desarrollo de software
+
+Esta sección sirve como introducción. para los temas correspondientes a las preguntas de investigación cuyos ámbitos se enfocan en 5 aspectos del desarrollo de software actual: la estructuración del ciclo de vida, la propuesta de nuevos marcos de trabajo, la generación de arquitectura y toma de decisiones con IA, las dinámicas de colaboración, comunicación y pensamiento crítico y la mitigación de riesgos del código generado.
+
+=== Antecedentes de la IA.
+
+#cite(<historical>, form: "prose") explican que el desarrollo de inteligencia artificial es un campo que data desde el siglo pasado. Fue en la Conferencia de Dartmouth donde el cienfítico John MacCarthy hizo uso por primera vez del término IA. A partir de ese momento se han conseguido importantes avances en el campo.
+
+Primero se puede distinguir el enfoque basado en reglas. Los primeros sistemas de entre 1950 a 1960 tenían como fundamento la lógica formal, la representación simbólica de enunciados y la deducción de los valores de verdad en la estructura de las proposiciones. Posteriormente, el siguiente enfoque fueron los sistemas expertos, puestos en escena en los años 1970 a 1980, que consistían en programas especializados que pretendían emular el experticio y dominio humanos en un área específica. Los sistemas expertos podían estar basados en reglas pero también admitían otros métodos como la lógica difusa o métodos bayesianos. 
+
+Pese a los avances, hubo otro periodo en la historia de la IA conocido como estancamiento. El nombre deriva de una recesión en la investigación debido a la pérdida de interés y falta de financiamiento, además de que la capacidad de cómputo no era tan avanzada para soportar los modelos teóricos que investigaban los científicos de la computación. Esto dejó de ser una limitante desde finales de los años 90, y no ha dejado de acelerar. Las computadoras actuales tienen mayores capacidades para el procesamiento de cantidades enormes de datos, y, junto con el surgimiento de la computación en la nube, se ha impulsado los nuevas ideas del aprnedizaje estadístico o Machine Learning y el desarrollo de redes neuronales profundas o Deep Learning. En los últimos años, a partir de 2020 se han popularizado de manera exponencial los modelos de lenguaje y agentes por medio de chatbots, que en la práctica se han inmiscuido en la vida diaria de las personas. En el ámbito educativo, se han relegado los primeros enfoques basados en lógica y se ha priorizado la enseñanza del machine learning y deep learning en virtud de sus aplicaciones.
+
+=== Generación de código con modelos de lenguaje
+
+Considerando los avances descritos en la sección anterior, los modelos de lenguaje han resultado altamente efectivos para las tareas lógico-matemáticas, destacando la programación. Aunque inicialmente los LLMs resultaban meras herramientas secundarias se han ido entrenando con código fuente de plataformas como GitHub y han alcanzado un valor relevante para la industria del desarrollo de software de tal forma que los desarrolladres se encuentran en una posición de aprender necesariamente cómo integrar la IA en su trabajo.
+
+Para #cite(<survey>, form: "prose"), se pueden identificar las siguientes clasificaciones de los modelos de lenguaje según su arquitectura:
+
+1. *Modelos encoder*: esta categoría encierra modelos preparados principalmente para la comprensión de tareas de programación, predicción del tipado, recuperación de código (encontrar patrones o escribir documentación) y la detección de piezas de código similares para favorecer la refactorización, reducir la deuda técnica o la detección de plagio. En general, se tratan de tareas de comprensión.
+
+2. *Modelos decoder*: los modelos de decoder se destacan en la generación de código, la conversión de código entre distintos lenguajes de programación sin alterar la lógica y la refactorización de código a menos líneas. Estas son tareas de generación de código.
+
+3. *Modelos encoder-decoder*: como su nombre indica, estos modelos integran las capacidades de encoder y decoder en un mismo modelo. Son buenos para la comprensión como para la generación de código fuente.
+
+Más allá de las clasificaciones de modelos y sus capacidades, todos siguen un proceso en común para abordar el problema. Primero se analiza y se descompone la entrada, o prompt, del usuario y se recuperan patrones de código que coincidan con lo solicitado. Posteriormente se utilizan estas piezas para formar un solo componente de código como respuesta del LLM.
+
+Para la optimización en la generación de contenido, los modelos de lenguaje se sirven de técnicas como el fine-tuning, el prompt engineering o el aprendizaje por refuerzo, o sea, se recibe una recompensa en base a la calidad de la respuesta y el modelo busca maximizar esa puntuación con base en compiladores e interpretes.
+
+=== Agentes autónomos y vibe coding.
+
+Los modelos de lenguaje se utlizan por medio de chatbots donde el usuario se comunica con la IA utilizando lenguaje natural. Es de esta manera que han surgido dos estilos de desarrollo que involucra el uso de IA generativa, cada estilo con un distinto nivel de autonomía y conn diferentes responsabilidades para el desarrollador @sapkota2025vibecodingvsagentic:
+
+1. *Vibe coding*: #cite(<feng2026visionarylookviberesearching>, form: "prose") ha definido el vibe coding como la práctica en la que un usuario envía descripciones de metas en lenguaje natural con la intención de permitir al modelo la generación de código. Los siguientes pasos del vibe coding son iteraciones a modo de conversación. La revisión línea por línea queda a decisión del usuario que, con su conocimiento, puede ser más o menos minucioso dependiendo de la dificultad de la tarea y así asegurar la calidad y cumplimiento de los objetivos. Es por eso que algunos desarrolladores eligen utilizarlo para el prototipado, exploración creativa o para construir interfaces de usuario.
+
+2. *Agentes Autónomos*: el concepto de agentes no es nuevo, pero es el más relevante actualmente en el desarrollo. Los agentes son entidades autónomas que funcionan por medio de objetivos (el desarrollador establece objetivos de alto nivel) que es capaz de descomponer en subtareas, utilizar herramientas a su disposición, ejecutar pruebas en entornos aislados y corregir sus errores en el camino. Esto es lo que se conoce como la anatomía del agente. Los modelos actuales permiten generar piezas de código complejas por medio de razonamiento avanzado lo cual ha impactado en el desarrollo de software actual.
+
+Ambos estilos influyen en la cognición del desarrollador, y más importante aún, en el resultado final de los proyectos de software.
+
+=== Panorama actual de la adopción y tendencias del uso de IA en la industria del software.
+
+La adopción de IA generativa en la industria del software ha aumentado de manera importante, y sus efectos en los desarrolladores y proyectos de software han empezado a estudiarse para determinar mejores estrategias y resultados de la IA generativa. Algunas de tales observaciones se exploran en las siguientes secciones. 
+
+Teniendo en cuenta el ciclo de vida del software, #cite(<Tabarsi_2026>, form: "prose") ha declarado que la medida de uso de la IA es variable a lo largo de sus etapas:
+      
+1. *Requisitos*: la etapa de requisitos tiene un menor uso de IA, aunque como se verá en algunas propuestas de metodologías, la documentación del proyecto sea prioritaria ya que los modelos se sirven de las especificaciones para sus resultados.
+2. *Diseño*: el diseño corresponde a las decisiones importantes sobre la arquitectura de un sistema. Esta etapa tiende a unificarse con los requisitos y planeación. Cuando se trata de cuestiones críticas los desarrolladores con mayor conocimiento prefieren decidir a juicio propio y en algunos casos mediante métodos que utilizan la IA como asistente.
+3. *Implementación:* es la etapa con mayor uso de IA generativa dado las capacidades de generación de código. Tanto los desarrolladores junior como sénior delegan la codificación a los agentes, pero por razones opuestas. Un desarrollador experto la utiliza para ahorrar tiempo en tareas repetitivas, mientras que los junior la utilizar para cubrir su deuda de conocimiento. Para obtener mejores resultados las estrategias propuestas han sido desarrolladas desde el prompt engineering al harness engineering.
+4. *Pruebas y revisión de código*: el tema de las pruebas se ha vuelto más importante dado que el código generado por IA puede contener errores, y mientras se desplaza la integración de IA a las etapas tempranas del ciclo de vida, diferentes pruebas también han de ser implementadas para asegurar la calidad. Algunos ingenieros deciden delegar a la IA la escritura de pruebas unitarias de manera automática.
+5. *Debugging, refactorización y documentación*: la refactorización y correción de código se ha vuelto más común, pero también depende de la minuciosidad del usuario. La refactorización puede ser manual o mediante solicitudes a los LLMs.
+
+Para #cite(<11499432>, form: "prose"), existe una etapa anterior a la de requisitos: la ideación. Se trata de usar la IA para identificar ideas de negocio, incluso elegir los modelos de IA que son convenientes para el proyecto en cuestión y poner a prueba los prompts y sus resultados. Las etapas siguientes se apegan al modelo tradicional: requisitos, desarrollo, pruebas y validación. Posteriormente, ocurre otro apartado denominado \"Operación\", que consiste en el despligue, monitoreo y la evaluación del tiempo de ejecución y posiblemente la mejora del sistema. Para este autor, siempre es posible regresar a cada apartado descrito anteriormente.
+
+=== Riesgos y limitaciones del desarrollo asistido por IA.
+
+La integración de IA en el desarrollo de software trae beneficios visibles en cuanto a tiempo y cobertura de conocimiento. Sin embargo, también es importante resaltar cuáles son los posibles inconvenientes de un uso inadecuado de estas herramientas. Algunos de estos riesgos son:
+
+1. *Deuda técnica y deuda cognitiva*: la deuda técnica ya es un aspecto de riesgo en cualquier proyecto de software. Los agentes de desarrollo pueden generar piezas de código inecesarias o código duplicado bajo una mala dirección. Sin embargo, ahora también se tiene el riesgo de que los desarrolladores caigan en una deuda cognitiva, o sea, la brecha de aprendizaje que puede existir cuando se acepta sin revisión el código generado. Este riesgo es muy común entre los desarrolladores con menor experiencia, puesto que completan actividades para las cuales no están preparados con el costo de ampliar más su desconocimiento en etapas avanzadas del proyecto, dificultando el mantenimiento o refactorización frente a decisiones tardías.
+
+2. *Mayor tasa de errores*: así como se genera código de manera instantánea y de manera acelerada, también ha crecido la aparición de errores y bugs en comparación que el código escrito por humanos. Han incrementado los errores de lógica e incluso de legibilidad, así como omisiones en el manejo de excepciones. En otros casos donde se ha puesto a prueba el código generado con pruebas unitarios, se han contemplado después comportamientos no esperados. Este riesgo demuestra que se requiere una revisión humana previo a las pruebas unitarias antes de aceptar el código.
+
+3. *Vulnerabilidades*: los errores no solo se limitan a las funcionalidades esperadas del sistema, sino que también se extienden del lado de la ciberseguridad. Existe el riesgo de que los desarrolladores dejen de lado las prácticas de desarrollo de software seguro cuando confían todos los resultados generados por la IA. Entonces, pueden encontrarse vulnerabilidades en un sistema que no contempla las prácticas de software seguro, siendo propenso a posibles ataques en un ambiente de producción. Esto podría desembocar en pérdidas de información, dinero, prestigio, etc.
+
+4. *Atrofia de habilidades y caída del aseguramiento de la calidad*: cuando se dejan de lado las prácticas de verificación, los desarrolladores caen en un uso inadecuado de la IA generativa. Se corre el riesgo de una nueva generación de desarrolladores que confíen todas sus actividades a un modelo de lenguaje, lo cual conlleva una crisis en las habilidades de ingeniería y creatividad humanos, las cuales son importantes para los proyectos de software que demanda la industria actual.
+
+5. *Riesgos legales*: además de los riesgos técnicos en los desarrolladores, existen cuestiones relacionadas con la propiedad intelectual del software. Si un sistema ha sido creado con código generado por inteligencia artificial, entonces la autoría puede quedar puesta en duda. También existe el debate las licencias de código abierto y si resulta lícito que los datos sea untilizados para entrenar y mejorar los modelos de lenguaje.
+
+== Habilidades blandas en el desarrollo de software.
+
+En esta sección se afirma que la integración de de IA no solo impacta a nivel técnico en un proyecto, sino que también influye en las habilidades blandas de los desarrolaldores. Se describe particularmente tres aspectos: la comunicación técnica (prompts), el trabajo colaborativo y el pensamiento crítico.
+
+=== Ingeniería de prompts efectiva para el desarrollo de software.
+
+El primer aspecto de las habilidades blandas que es influido por el uso de IA en un proyecto es la comunicación. Como indican #cite(<khojah2024humantohumanhumantobotconversationssoftware>, form: "prose"), cuando se trata de la colaboración entre desarrolladores humanos, existe un contexto explícito (definido por la documentación) e implícito (los comportamientos personales de cada miembro del equipo, ambiente laboral, etc.) que se encuentra de por medio en el proyecto. Por otro lado, la comunicación entre humano-LLM debe establecer el contexto para poder desempañarse de manera eficiente en el proceso de trabajo. De ahí el surgimiento del prompt engineering y harness engineering. La calidad de los resultados dependen no solo del conocimiento técnico inherente del desarrollador, sino de su capacidad para comunicarlo y personalizar un agente para el proyecto.
+
+=== Trabajo colaborativo en el desarrollo de software con IA.
+
+Además de la comunicación humano-LLM, la IA también influye en la interacción entre integrantes del equipo. #cite(<11363384>, form: "prose") declara que los desarrolladores Sénior prefieren que los desarrolladores novatos utilicen IA para responder preguntas triviales o rutinarias, y reservar las preguntas que requieren discusión y múltiples puntos de vista bajo la guía humana. Ante esto, los novatos declaran que esta dinámica resulta cómoda cuando se trata de preguntas que les apena consultar con los superiores. En este sentido, es importante la habilidad de delegar preguntas a la IA generativa para mantener la concentración en las tareas inmediatas y el ritmo de trabajo. Como resultado, se reportó un 59% de mejoría en los tiempos de las actividades y además algunos desarrolladores dicen haber incrementado la confianza en las soluciones.
+
+Estas dinámicas también se observan en el trabajo en parejas (pair-programming). En este caso #cite(label("10.1145/3803437.3806702"), form: "prose") dice que en esta modalidad de trabajo, se han encontrado tres patrones diferentes del uso de LLMs en las actividades. Los pares pueden elegir trabajar con un LLM compartido donde un desarrollador dirige y escribe los prompts y el segundo contribuye a construir y revisar la respuesta. La segunda forma de trabajo es utilizar dos instancias de LLM para una misma actividad; este enfoque permite explorar las capacidades no determinísticas de la IA pero puede causar problemas de desviación de contexto. Adicionalmente, los desarrolladores pueden separar las actividades en subactividades para cada quien trabajar en su propia instancia; este modo de trabajo requiere mayor coordinación para asegurar la coherencia.
+
+Así también, la colaboración se extiende al revisar la integración de código mediante pull requests. A este respecto, #cite(<Cynthia_2026>, form: "prose") indica que se ha encontrado que los desarrolladores principales tienden a priorizar soluciones alternativas frente a los problemas relacionados con código generado mientras que los desarrolladores secundarios se enfocan en la organización del código.
+
+=== Desarrollo del pensamiento crítico con asistentes de desarrollo.
+
+La aceptación de código no debe ser una cuestión trivial, requiere una revisión crítica sobre los resultados de la IA. #cite(label("10.1145/3808120"), form: "prose") afirman que aumenta el escepticismo de los desarrolladores con el uso de código generado por IA. Prefieren utilizar sólo porciones de código y escribir el resto manualmente porque es más fácil la verificación posterior. Esto es particularmente útil si se tiene en cuenta que previene la acumulación de errores, que podría desembocar en costos mayores de tiempo, dinero y esfuerzos en etapas avanzadas de un proyecto.
+
+== Marco actual del proceso de desarrollo de software y competencias técnicas impulsados por IA.
+
+Esta sección expone la propuesta de algunos autores en cuanto a metodologías se refiere, además de la revisión del ciclo de vida y los cambios en los roles de trabajo cuando se integra IA en el desarrollo de un proyecto. Siendo así, es posible ver que los componentes internos de los marcos de trabajo y las etapas del ciclo de vida pueden ser transformados y requieren atención las investigaciones en este ámbito.
+
+=== Ciclo de vida en el desarrollo de software asistido por IA.
+
+#cite(<11052848>, form: "prose") hace una aportación sobre las perspectivas del ciclo de vida en el panorama actual, y afirma que se puede estructurar en 4 fases integradas: la planificación y diseño que incluye la recolección de requisitos, arquitectura y prototipado; la implementación que abarca autocodificación, depuración y control de precisión; las pruebas generadas con IA y el despliegue y optimización que incluye la configuración de pipelines CI/CD, monitoreo e ingeniería financiar para gestionar costos computacionales.
+
+=== Metodologías ágiles potenciadas con agentes de IA.
+
+Para llevar a cabo las etapas del ciclo de vida, se han propuesto diferentes metodologías. En el trabajo de #cite(label("10.1145/3832783.3834536"), form: "prose") se evalúa un marco de trabajo propuesto denominado Command Coding que requiere habilidades nivel senior en arquitectura. La metodología fue evaluada en el desarrollo de la librería all2md; el proyecto fue completado en 41 días de trabajo y se estima que acelerar el trabajo entre 25 y 40 veces el ritmo de trabajo en comparación con el desarrollo tradicional sin pérdida de la calidad. Esto se logra mediante sprints pequeños diarios que desarrollan de 3 a 5 elementos de trabajo. Los autores resaltan que saber dirigir un grupo de desarrolladores junior es equivalente a dirigir un grupo de agentes, de ahí la exigencia de este marco de trabajo.
+
+De manera similiar, #cite(<article>, form: "prose") evaluaron una metodología enfocada en la interacción humano-IA denominada Collaborative Iterative Co-Authoring Process (CICAP). Se evaluó este marco de trabajo en el desarrollo de un plugin para la plataforma Moodle y se observó una reducción del 60% del tiempo total estimado del proyecto. El flujo de trabajo consta de 6 etapas que incluye la documentación final de los prompts y su respuesta para la reproducibilidad y aprendizajes en proyectos futuros. Esta metodología resulta particularmente interesante en el aspecto educativo, ya que puede ayudar a los estudiantes a desarrollar pensamiento crítico en la práctica.
+
+Por otro lado, #cite(<boas2026developerneedcasestudy>, form: "prose") presentan la metodología Specification-Driven Development (SDD) como un paradigma emergente en el desarrollo asistido por IA. Esta metodología se fundamenta en el desarrollo dirigido por pruebas y el objetivo principal es generar especificaciones que un agente de IA pueda implementar sin ambigüedad. En este caso, los autores evalúan el desarrollo de una plataforma de firma digital para un banco en el que un solo desarrollador configura los roles de varios agentes (Product Manager, Specification y Developers).
+
+=== Cambios en los roles de trabajo en proyectos asistidos por IA.
+
+Con respecto al estudio de #cite(<boas2026developerneedcasestudy>, form: "prose"), la configuración de agentes propuesta tiene implicaciones para con la organización de un equpo de trabajo, puesto que los autores sugieren sugiere que la inteligencia artificial maximiza la tendencia de reducción de equipos de trabajo que requieren mayor coordinación, pero que disminuye la especialización que ocupa cada miembro. Mediante el uso de agentes de IA, un ingeniero puede trabajar sin sufrir la carga cognitiva de un equipo de trabajo y con los beneficios de las capacidades de un equipo de trabajo, asignando un rol a múltiples agentes de IA.
+
+En este caso, se estructuran tres roles durante el ciclo de vida:
+
+1. *Product manager*: agente configurado con conocimiento del dominio del problema.
+2. *Agente de especificaciones*: con acceso a repositorios, microservicios, componentes, etc.
+3. *Desarrolladores*: divididos entre módulos críticos, como reglas de negocio y casos de uso, y módulos no críticos como integración de APIs, configuración de cola de mensajes y código boilerplate. 
+
+=== Generación de arquitectura de software con el uso de IA.
+
+El diseño de arquitectura de software y sus decisiones conforman las actividades más importantes de los ingenieros de software, y con la IA generativa se han alterado estas prácticas. Con base en una encuesta, #cite(<wang2026usingllmssoftwaredesign>, form: "prose") han observado que los LLMs se han utilizado para actividades de diseño de alto nivel, descomposición modular, estructura organizacional, pros y contras, así como patrones de interacción y coordinación. 
+
+A pesar de esto, las actividades requieren dirección por parte del desarrollador. #cite(label("10.1145/3803291.3803317"), form: "prose") indican que los ingenieros deben guiar a la IA para definir esquemas de datos y estructurar arquitecturas multicapa, de otra manera la IA genera componentes aislados que difícilmente pueden integrarse, esquemas con falta de coherencia y mecanismo de seguridad deficientes. 
+
+Entonces, dada la importancia de guiar a la IA, #cite(<vanheesch2026remainhumansoftwarearchitecture>, form: "prose") resaltan la importancia que tiene la especificación previo a la implementación por parte de agentes de IA, puesto que la calidad de la salida es directamente proporcional a la precisión de la entrada especificada. Así lo han reportado participantes en encuestas. También señala que algunos usuarios prefieren implementar algunas características de manera independiente para que el agente aprenda de manera más rápida el estilo del código. 
+
+Para abordar estos aspectos de la direcciónde la IA, #cite(<11575292>, form: "prose") proponen Attribute-Driven Design (ADD) como método de arquitectura, esto es descomponer el diseño arquitectónico en pasos secuenciales para generar artefactos intermedios en el proceso.
+
+1. *Definición de rol*: configurar el perfil del LLM como arquitecto sénior que justifica cada propuesta por atributo de calidad, así como la evaluación de ventajas y desventajas.
+
+2. *Architectural drivers*: proporcionar los drivers arquitectónicos como entradas al LLM que incluyen requisitos funcionales primarios, escenarios de atributos de calidad, restricciones y decisiones arquitectónicas. Estos artefactos deben ser prioritarios.
+
+Si bien es necesario la generación de artefactos, también resulta importante mantenerlos actualizados conforme se avance un proyecto y con posibles cambios. Fren te a esto, #cite(<klatt2026asawagenticsoftwarearchitecture>, form: "prose") proponen Agentic-Software Architecture Workflow (A-SAW) como un flujo de trabajo de tres capas (Artifact, Agent Orchestration, Human Review) para crear artefactos de arquitectura y reducir el esfuerzo de mantenerlos actualizados en las iteraciones del ciclo de vida del software. 
+
+=== Validación del código generado por IA
+
+Como parte de las actividades del ciclo de vida, la validación es importante. Si las decisiones de arquitectura contemplan la revisión humana, la seguridad del código debe ser supervisada y gestionada durante el desarrollo. En la metodología de Command Coding #cite(label("10.1145/3832783.3834536")) la revisión es continua y tiene tres escenarios:
+
+1. *Filtros automáticos de seguridad*: se ejecuta en cada commit el código, tipado, ejecución pruebas y escaneo de calidad.
+2. *Revisión entre modelos*: cada 3-5 elementos de trabajo un modelo diferente del que genera el código revisa el código, vulnerabilidades, consistencia de patrones y que sea coherente con la arquitectura.
+3 *Revisión humana*: la revisión de humanos se enfoca en elementos críticos de seguridad, decisiones en el diseño de APIs, alineación con la arquitectura y adecuación de pruebas.
+
+Para el caso de las correcciones, #cite(<fawzy2026promptingverificationexperienceshapes>), señalan que los desarrolladores experimentados suelen optar por la corrección manual antes que pedirle a la IA que corrija su propio código. 
+
+#cite(label("10.1145/3772318.3790850")) menciona además que los desarrolladores suelen solicitar explicaciones de las modificaciones de múltiples archivos, examinar diferencias de código y solicitar revisiones ante la sobre-generación de archivos o fallos. 
+
+=== Pruebas de Software dirigidas por IA
+
+Dentro de los controles de seguridad, las pruebas resultan en una actividad que puede ser optimizada con IA. La IA generativa también puede utilizarse para la escritura de pruebas unitarias específicas pero también para la verificación de código recién escrito para encontrar errores lógicos, vulnerabilidades o casos de refactorización #cite(label("10.1016/j.infsof.2025.107751")). 
+
+En cuanto a las evaluaciones, #cite(label("10.1145/3702987")) propone casos de prueba técnicos basados en criterios de aceptación que utilizan lenguaje Gherkin. 
 
 = Antecedentes de investigación y del contexto
 
@@ -242,10 +371,6 @@ Analizar los conocimientos, tecnologías, competencias y criterios de formación
 + Identificar las prácticas actuales de diseño de arquitectura y desarrollo de sistemas de los ingenieros de software potenciadas con el uso de IA.
 + Examinar la comunicación, pensamiento crítico y trabajo colaborativo de los ingenieros de software en un contexto de trabajo asistido por IA.
 + Identificar las prácticas de validación y aseguramiento de la calidad que emplean los ingenieros de software para mitigar los riesgos del código generado por agentes de IA. 
-
-== Hipótesis
-
-#lorem(100)
 
 = Justificación del problema 
 
