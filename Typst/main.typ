@@ -138,7 +138,7 @@
 // ==========================================
 
 #show: formato_apa.with(
-  titulo: "Habilidades requeridas por los ingenieros de software ante la llegada de la IA",
+  titulo: "Ciclo de Vida, Marcos de Trabajo y Prácticas de la Ingeniería de Software en la era de la IA",
   autor: "Abraham Giovani Barrera Torres",
   afiliacion: "Facultad de Contaduría y Administración, Universidad Veracruzana",
   curso: "Proyecto Guiado",
