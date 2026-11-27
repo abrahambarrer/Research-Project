@@ -348,11 +348,38 @@ En cuanto a las evaluaciones, #cite(label("10.1145/3702987")) propone casos de p
 
 = Antecedentes de investigación y del contexto
 
-#lorem(100)
+En este apartado se presentan estudios de investigación cuyo caracter temático es similar al proyecto de investigación actual. Los siguientes estudios no forman parte de los resultados de la revisión sistemática de literatura llevada a cabo.
+
+== Methods and Techniques of Agentic Software Engineering: A Systematic Literature Review
+
+El artículo es una revisión sistemática de la literatura sobre los cambios que surgen a partir de la integración de agentes autónomos (por medio de modelos de lenguaje e inteligencia artificial) en el proceso de desarrollo de software. Los autores sugieren que este paradigma afecta en la toma de decisiones, la escritura de código y la colaboración en el ciclo de vida. Para esta revisión se tomaron en cuenta publicaciones de los años 2022 a 2026, siendo considerados 61 estudios de alta calidad. Los resultados apuntan que los agentes tienen potencial para automatizar el trabajo de los desarrolladores, pero que se reconocen los riesgos de coordinación, fiabilidad y explicabilidad. Es así que nace la ingeniería de software agéntica como concepto para mejorar la productividad de desarrolladores, calidad del código y automatización de procesos.
+
+== AI-driven Software Development: A Pragmatic Path to Agentic Development Processes
+
+El estudio presenta cuatro etapas de investigación, la primera es una revisión de la literatura sobre el desarrollo de software asistido por IA utilizando las fuentes académicas ACM Digital Library, IEEE Xplore, arXiv y Google Scholar. La segunda etapa examina las actividades de ingeniería de software con el uso de IA mediante los hallazgos de la investigación, reportes de práctica y experiencia. La tercera etapa consiste en una propuesta de modelo que distingue entre los términos asistido por IA, integración de IA y desarrollo de software dirigido por IA. La etapa final consiste en un análisis exploratorio de un caso de estudio de una compañía de software que no evalúa empíricamente el modelo propuesto pero sí lo pone en contexto. Esta etapa fue conducida con información pública disponible, plataformas, patrones de desarrollo y la experiencia de los autores.
+
+== The AI-Native Software Development Lifecycle: A Theoretical and Practical New Methodology
+
+El trabajo es un _white paper_ que hace una propuesta teórica de alteración del ciclo de vida de desarrollo de software que integra IA en cada etapa del desarrollo. Los autores introducen el modelo _V-Bounce_ como adaptación al modelo-V tradicional con la integración de IA de principio a fin. Se detalla que este modelo potencialmente reduce el tiempo de implementación y priorizando los requisitos, diseño de arquitectura y validación continua. También se reflexiona acerca del rol de los desarrolladores que pasan de implmentadores hacia un papel como validadores y verificadores ya que la IA se convierte en un motor de implementación. Finalmente, se concluye que es necesaria poner a prueba empíricamente el modelo, la fiabilidad y sesgo, marcos legales y éticos, la investigación hacia la ingeniería de requisitos con IA, sistemas con IA que se adapten de proyecto a proyecto y las implicaciones de seguridad.
+
+== Assistance to Autonomy: A Systematic Literature Review of Agentic AI across the Software Development Life Cycle
+
+La investigación se justifica dado la adopción de la IA agéntica para el desarrollo de software en las organizaciones, pero cuya adopción es carente de un marco referencial y por lo tanto es necesario hacer una síntesis madura que cubra los patrones arquitectónicos recomendados y las limitaciones existentes en los entornos de despliegue. La técnica de la investigación es la revisión sistemática de la literatura en base a cuatro fuentes de información con más de 1600 publicaciones candidatas y con una selección final de 92 estudios primarios que fueron revisados manualmente y siguiente las guías de Kitchenham. Los resultados indican que el principal factor que facilita la adopción de IA es la verificabilidad puesto que las salidas generadas por IA pueden ser evaluadas objetivamente pero las fases iniciales del ciclo de vida requieren otro enfoque. También se identifica el rol de Planificador-Ejecutor-Auditor como el principal patrón dominante.
+
+== Agentic Artificial Intelligence in Software Engineering: Integration Points, Architectural Frameworks, Empirical Evaluation, and Governance
+
+El artículo introduce un marco de trabajo que integra la IA agéntica en el proceso de desarrollo de software. La investigación tiene un enfoque mixto que incluye una revisión sistemática de literatura considerando los años 2024 a 2025 y un análisis cuasi-experimental basado en el cuatro proyectos de desarrollo de software empresarial en el periodo abril-septiembre de 2025. Los resultados dejan ver puntos importantes a tomar en cuenta y capacidades arquitectónicas que fueron evaluadas previo y después en estudios de referencia. El experimento en proyectos de software demostró reducir los ciclos de tiempo, mejoras en el tiempo de recuperación ante fallos y un decrecimiento en los errores de modificación. Así, se concluye que los sistemas guiados por IA agéntica son relevantes para la ingeniería de software empresarial durante el desarrollo, testeo y etapas de operación.
 
 = Planteamiento del problema
 
+En esta sección se ponen de manifiesto las preguntas y objetivos de la investigación. Para ambos se enuncia la pregunta y objetivos generales para luego declarar preguntas y objetivos particulares.
 == Pregunta de investigación
+
+Establecidos el planteamiento del problema se enuncia a continuación la pregunta de investigación objetivo del trabajo:
+
+¿Cómo cambian las prácticas de la ingeniería de software en el desarrollo de proyectos cuan son impulsados por IA?
+
+De manera consecuente, se enuncian las preguntas de investigación específicas que se abordan con el trabajo realizado:
 
 + ¿Cómo se estructuran las etapas del ciclo de vida de software con la integración de IA generativa?
 + Si el desarrollo se lleva a cabo con el uso de IA generativa, ¿cuáles son las metodologías de trabajo que resultan más efectivos para optimizar el desarrollo de software?
@@ -362,7 +389,7 @@ En cuanto a las evaluaciones, #cite(label("10.1145/3702987")) propone casos de p
 
 == Objetivo General
 
-Analizar los conocimientos, tecnologías, competencias y criterios de formación académica que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
+Analizar los conocimientos, tecnologías, competencias y prácticas que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
 
 == Objetivos Específicos
 
@@ -406,7 +433,19 @@ La investigación se basa en la revisión documental de publicaciones científic
 
 La muestra se obtuvo mediante un muestreo por criterio, ya que los estudios se seleccionaron según su relación para las preguntas de investigación. Tras aplicar los criterios de inclusión y exclusión en tres etapas y la evaluación de calidad, la selección final fue de 20 estudios. Por base de datos, arXiv aportó 6, ACM 6, Scopus 4, IEEE 3 y ScienceDirect 1.
 
-= Cronograma de la investigación
+#[
+  #set page(flipped: true)
+  = Cronograma de la investigación
+
+  En la @gantt se muestra el cronograma de actividades que se llevo a cabo para el desarrollo del trabajo de investigación. Abarca desde el periodo del 1 de septiembre de 2026 hasta la entrega final que es el 4 de diciembre de 2026.
+
+  #align(center + horizon)[
+    #figure(
+      image("../images/gantt.png", width: 110%),
+      caption: [Diagrama de Gantt.]
+    ) <gantt>
+  ]
+]
 
 // Referencias
 #pagebreak()
