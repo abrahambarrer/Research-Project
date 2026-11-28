@@ -143,7 +143,7 @@
   afiliacion: "Facultad de Contaduría y Administración, Universidad Veracruzana",
   curso: "Proyecto Guiado",
   instructor: "Dra. Ma. Teresa de la Luz Sainz Barajas",
-  fecha: "9 de noviembre de 2026",
+  fecha: "27 de noviembre de 2026",
 )
 
 // Primeros títulos sin numeración
@@ -151,7 +151,7 @@
 
 = Introducción
 
-El presente trabajo es un reporte de revisión sistemática de la literatura (RSL) desarrollado bajo las directrices metodológicas de Kitchenham y Charters. La investigación aborda la transformación de la ingeniería de software ante la integración de agentes de codificación y modelos de inteligencia artificial generativa en el ciclo de vida del desarrollo. Se examinarán las metodologías propuestas que integran IA en el desarrollo de proyecto de software y cómo cambian las dinámicas de trabajo y las competencias de trabajo..
+El presente trabajo es un reporte de revisión sistemática de la literatura (RSL) desarrollado bajo las directrices metodológicas de Kitchenham y Charters. La investigación aborda la transformación de la ingeniería de software ante la integración de agentes de codificación y modelos de inteligencia artificial (IA) generativa en el ciclo de vida del desarrollo. Se examinarán las observaciones del ciclo de vida del software y las metodologías propuestas que integran IA en el desarrollo de proyectos de software, cómo cambia el diseño arquitectónico, las dinámicas de colaboración, comunicación y el pensamiento crítico, y cuáles son las prácticas de los ingenieros de software para reducir los riesgos al trabajar con IA.
 
 // ==========================================
 // ENCENDEMOS LA NUMERACIÓN PARA EL RESTO DEL TEXTO
@@ -159,7 +159,6 @@ El presente trabajo es un reporte de revisión sistemática de la literatura (RS
 #set heading(numbering: "1.1.")
 #counter(heading).update(0) // Reiniciamos el contador a 0. El próximo será el 1.
 
-#pagebreak()
 
 = Fundamentos
 
@@ -187,14 +186,12 @@ A partir de esta transición del desarrollo tradicional hacia un modelo fundamen
 la orquestación mediante agentes autónomos de inteligencia artificial, surge la necesidad
 de replantear los principios actuales de la disciplina. Este trabajo pretende determinar cuáles son las metodologías, prácticas de ingeniería de software y dinámicas de colaboración, comunicación y pensamiento crítico que garantizen la efectividad operativa del desarrollo.
 
-#pagebreak()
-
 == Objetivo de la RSL
 
 #set enum(numbering: "1.1.", full: true)
 
 === Objetivo General:
-Analizar los conocimientos, tecnologías, competencias y criterios de formación académica que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
+Analizar los conocimientos, tecnologías, competencias y prácticas que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
 
 === Objetivos Específicos:
 
@@ -497,6 +494,46 @@ Para la evaluación de la calidad de las fuentes se tomaron en cuenta los criter
   caption: [Evaluación de la calidad QA],
 )
 
+Los resultados finales después de la evaluación de la calidad se muestran en la @fuentes-primarias, teniendo una selección de 20 artículos considerados para dar respuesta a las preguntas de investigación.
+
+#show figure.where(kind: table): set block(breakable: true)
+
+#figure(
+  table(
+    columns: (auto, 1fr),
+    align: (top + left, top + left),
+    stroke: 0.5pt,
+
+    // Encabezado repetible en cada página
+    table.header(
+      [*ID*], [*Título del Artículo*]
+    ),
+
+    // Filas de datos
+    [1], [A-SAW: The Agentic Software Architecture Workflow],
+    [2], [A Framework for Evaluating GenAI Adoption and Use in Software Engineering],
+    [3], [Are We All Using Agents the Same Way? An Empirical Study of Core and Peripheral Developers’ Use of Coding Agents],
+    [4], [Better Together: An LLM-Assisted Approach to Designing Software Architectures Using Attribute-Driven Design],
+    [5], [CICAP: A Human-AI Co-creation Paradigm for Ethical and Efficient Plugin Development in Moodle],
+    [6], [Code with Me or for Me? How Increasing AI Automation Transforms Developer Workflows],
+    [7], [Command Coding: A Methodological Framework for AI-Accelerated Software Development],
+    [8], [Copiloting the future: How generative AI transforms Software Engineering],
+    [9], [Empowering Agile-Based Generative Software Development through Human-AI Teamwork],
+    [10], [From Human-to-Human to Human-to-Bot Conversations in Software Engineering],
+    [11], [From Prompting to Verification: How Experience Shapes Vibe Coding Practices],
+    [12], [From Disruptions to Discussions: How GenAI Impacts Human Interactions in Software Development],
+    [13], [Generative AI in Software Development: Challenges, Opportunities, and New Paradigms for Quality Assurance],
+    [14], [How Do Developers Interact with AI? An Exploratory Study on Modeling Developer Programming Behavior],
+    [15], [LLMs’ reshaping of people, processes, products, and society in software development: a qualitative exploration with early adopters],
+    [16], [One Developer Is All You Need: A Case Study of an AI-Augmented One-Person Squad in a Brownfield Enterprise],
+    [17], [Rethinking Software Engineering for Agentic AI Systems],
+    [18], [The Role of LLMs in Collaborative Software Design],
+    [19], [The Role of Software Engineering Knowledge in Shaping Effective AI-Driven Development],
+    [20], [What Will Remain Human in Software Architecture? A Focus Group Report]
+  ),
+  caption: [Tabla de fuentes primarias],
+) <fuentes-primarias>
+
 == Análisis de datos
 
 Los resultados posteriores al proceso de búsqueda con criterios de inclusión y exclusión y evaluación de la calidad se obtuvieron los siguientes resultados. En la @grafica-1 se observa el número de artículos obtenidos entre los años 2024 y 2026, distinguiendo cada base de datos por color. Aunque de acuerdo al criterio de inclusión 1 la búsqueda incluía artículos entre 2020 y 2026 se encontraron relevantes fuentes en los últimos 3 años. En el año 2026 fueron publicados más artículos relevantes, lo cual indica que los estudios relacionados con marcos de trabajo con integración de inteligencia artificial son cada vez más relevantes.
@@ -506,14 +543,14 @@ Los resultados posteriores al proceso de búsqueda con criterios de inclusión y
   caption: [Número de artículos por año]
 ) <grafica-1>
 
-En la @grafica-2 se observa la proporción de artículos según el tipo de investigación por tipo de datos empleados. La mayoría de estudios fueron de tipo mixto y el resto fueron investigaciones cualitativas. Esto significa que las investigaciones cualitativas no se realizaron de manera empírica sino con un enfoque exploratorio en estudios previos.
+En la @grafica-2 se observa la proporción de artículos según el tipo de investigación por tipo de datos empleados. La mayoría de estudios fueron investigaciones mixtas mientras que solo una investigación fue de carácter completamente cuantitativo. El resto de investigaciones fueron cualitativas . Esto significa que las investigaciones cualitativas no se realizaron de manera controlada sino con un enfoque exploratorio.
 
 #figure(
   image("../images/Figura2.png", width: 5.5in),
   caption: [Tipos de investigación en fuentes primarias]
 ) <grafica-2>
 
-En la @grafica-3 se muestra la proporción de artículos que presentan una propuesta de marco de trabajo, flujo o proceso para la ingeniería de software con IA. La mayoría de estudios se mantienen en la línea de evaluación, estudio de caso o revisión de literatura. El menor porcentaje corresponde a artículos que presentan una propuesta y la evalúan empíricamente.
+En la @grafica-3 se muestra la proporción de artículos según la pregunta de investigación. De la pregunta de investigación 3 acerca del diseño arquitectónico asistido por IA se obtuvieron mayor número de artículos, en particular de la fuente arXiv. La pregunta de investigación 2 acerca de los marcos de trabajo con integración de IA fue de la que menor número de artículos se encontraron.
 
 #figure(
   image("../images/Figura3.png", width: 5.5in),
@@ -521,6 +558,39 @@ En la @grafica-3 se muestra la proporción de artículos que presentan una propu
 ) <grafica-3>
 
 = Resultados
+
+*¿Cómo se estructuran las etapas del ciclo de vida de software con la integración de IA?*
+
+#show figure.where(kind: table): set block(breakable: true)
+
+#figure(
+  table(
+    columns: (auto, 1fr),
+    align: (top + left, top + left),
+    stroke: 0.5pt,
+
+    // Encabezado que se repite si la tabla se extiende a otra página
+    table.header(
+      [*Autor*], [*Respuesta*]
+    ),
+
+    // Filas de datos
+    [#cite(<Tabarsi_2026>, form: "prose")], [
+      Declara que los LLMs influyen en 5 fases del ciclo de vida del software. Se percibe que:
+      
+      - *Requisitos:* menor adopción de IA.
+      - *Diseño:* uso de LLMs para la descomposición del problema.
+      - *Implementación:* uso de estrategias de prompts sofisticadas.
+      - *Pruebas y revisión de código:* pruebas unitarias con limitaciones.
+      - *Debugging, refactorización y documentación:* el uso de LLMs reduce el tiempo de debugging.
+    ],
+
+    [#cite(<11052848>, form: "prose")], [El ciclo de vida se puede estructurar en 4 fases integradas: la planificación y diseño que incluye la recolección de requisitos, arquitectura y prototipado; la implementación que abarca autocodificación, depuración y control de precisión; las pruebas generadas con IA y el despliegue y optimización que incluye la configuración de pipelines CI/CD, monitoreo e ingeniería financiar para gestionar costos computacionales.],
+
+    [#cite(<11499432>, form: "prose")], [El proceso de software se extiende previo a los requisitos de un proyecto. En este caso, la Ideación comienza desde la adopción de una IA generativa: identificar las ideas de negocio, inquirir en modelos de IA, probar prompts de prueba y la selección de modelos. Las siguientes etapas del ciclo de vida corresponden al desarrollo, y son bastante apegadas al modelo tradicional: requisitos, desarrollo, pruebas y validación. El último gran apartado es la Operación: despliegue, monitoreo, evaluar tiempo de ejecución y mejora de la aplicación. Siempre es posible volver entre cada gran apartado, por ejemplo para cambiar de modelo de IA o para ampliar el desarrollo.],
+  ),
+  caption: [Etapas del ciclo de vida del software integrando IA],
+) <tabla-pregunta-1>
 
 *Si el desarrollo se lleva a cabo con el uso de agentes de IA, ¿cuáles son las metodologías de trabajo y procesos que resultan más efectivos para optimizar el desarrollo?*
 
@@ -545,7 +615,7 @@ En la @grafica-3 se muestra la proporción de artículos que presentan una propu
     [#cite(<boas2026developerneedcasestudy>, form: "prose")], [Presentan la metodología Specification-Driven Development (SDD) como un paradigma emergente en el desarrollo asistido por IA. Esta metodología se fundamenta en el desarrollo dirigido por pruebas y el objetivo principal es generar especificaciones que un agente de IA pueda implementar sin ambigüedad. En este caso, los autores evalúan el desarrollo de una plataforma de firma digital para un banco en el que un solo desarrollador configura los roles de varios agentes (Product Manager, Specification y Developers).],
   ),
   caption: [Metodologías de trabajo de desarrollo asistido por IA],
-) <tabla-pregunta-1>
+) <tabla-pregunta-2>
 
 *¿Cuáles son las prácticas de los ingenieros de software en el diseño arquitectónico de sistemas cuando el proceso de desarrollo es dirigido por IA?*
 
@@ -580,42 +650,11 @@ En la @grafica-3 se muestra la proporción de artículos que presentan una propu
     [#cite(<klatt2026asawagenticsoftwarearchitecture>, form: "prose")], [Propone Agentic-Software Architecture Workflow (A-SAW) como un flujo de trabajo de tres capas (Artifact, Agent Orchestration, Human Review) para crear artefactos de arquitectura y reducir el esfuerzo de mantenerlos actualizados en las iteraciones del ciclo de vida del software.],
   ),
   caption: [Prácticas de diseño arquitectónico asistido por IA],
-) <tabla-pregunta-2>
-
-*¿Cómo se estructuran las etapas del ciclo de vida de software con la integración de IA?*
-
-#show figure.where(kind: table): set block(breakable: true)
-
-#figure(
-  table(
-    columns: (auto, 1fr),
-    align: (top + left, top + left),
-    stroke: 0.5pt,
-
-    // Encabezado que se repite si la tabla se extiende a otra página
-    table.header(
-      [*Autor*], [*Respuesta*]
-    ),
-
-    // Filas de datos
-    [#cite(<Tabarsi_2026>, form: "prose")], [
-      Declara que los LLMs influyen en 5 fases del ciclo de vida del software. Se percibe que:
-      
-      - *Requisitos:* menor adopción de IA.
-      - *Diseño:* uso de LLMs para la descomposición del problema.
-      - *Implementación:* uso de estrategias de prompts sofisticadas.
-      - *Pruebas y revisión de código:* pruebas unitarias con limitaciones.
-      - *Debugging, refactorización y documentación:* el uso de LLMs reduce el tiempo de debugging.
-    ],
-
-    [#cite(<11052848>, form: "prose")], [El ciclo de vida se puede estructurar en 4 fases integradas: la planificación y diseño que incluye la recolección de requisitos, arquitectura y prototipado; la implementación que abarca autocodificación, depuración y control de precisión; las pruebas generadas con IA y el despliegue y optimización que incluye la configuración de pipelines CI/CD, monitoreo e ingeniería financiar para gestionar costos computacionales.],
-
-    [#cite(<11499432>, form: "prose")], [El proceso de software se extiende previo a los requisitos de un proyecto. En este caso, la Ideación comienza desde la adopción de una IA generativa: identificar las ideas de negocio, inquirir en modelos de IA, probar prompts de prueba y la selección de modelos. Las siguientes etapas del ciclo de vida corresponden al desarrollo, y son bastante apegadas al modelo tradicional: requisitos, desarrollo, pruebas y validación. El último gran apartado es la Operación: despliegue, monitoreo, evaluar tiempo de ejecución y mejora de la aplicación. Siempre es posible volver entre cada gran apartado, por ejemplo para cambiar de modelo de IA o para ampliar el desarrollo.],
-  ),
-  caption: [Etapas del ciclo de vida del software integrando IA],
 ) <tabla-pregunta-3>
 
-*¿De qué manera la integración de la IA generativa redefine la comunicación técnica, el pensamiento crítico y las dinámicas de colaboración en los equipos de desarrollo de software?*
+
+*¿De qué manera la integración de la IA generativa influye en la comunicación, el pensamiento 
+crítico y la colaboración en los equipos de desarrollo de software?*
 
 #show figure.where(kind: table): set block(breakable: true)
 
