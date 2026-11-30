@@ -191,7 +191,8 @@ de replantear los principios actuales de la disciplina. Este trabajo pretende de
 #set enum(numbering: "1.1.", full: true)
 
 === Objetivo General:
-Analizar los conocimientos, tecnologías, competencias y prácticas que requieren los ingenieros de software ante la tendencia de integrar inteligencia artificial en el desarrollo de proyectos software.
+
+Analizar cómo influye la inteligencia artificial en la estructuración del ciclo de vida, las metodologías de trabajo, las prácticas técnicas y competencias humanas en el desarrollo de proyectos de software.
 
 === Objetivos Específicos:
 
