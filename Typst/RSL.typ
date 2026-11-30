@@ -204,6 +204,12 @@ Analizar cómo influye la inteligencia artificial en la estructuración del cicl
 
 == Pregunta de investigación
 
+Establecidos el planteamiento del problema se enuncia a continuación la pregunta de investigación objetivo del trabajo:
+
+¿Cómo cambian las prácticas de la ingeniería de software en el desarrollo de proyectos cuan son impulsados por IA?
+
+De manera consecuente, se enuncian las preguntas de investigación específicas que se abordan con el trabajo realizado:
+
 + ¿Cómo se estructuran las etapas del ciclo de vida de software con la integración de IA generativa?
 + Si el desarrollo se lleva a cabo con el uso de IA generativa, ¿cuáles son las metodologías de trabajo que resultan más efectivos para optimizar el desarrollo de software?
 + ¿Cuáles son las prácticas de los ingenieros de software en el diseño arquitectónico de sistemas cuando el proceso de desarrollo es dirigido por IA generativa? 
@@ -555,7 +561,7 @@ En la @grafica-3 se muestra la proporción de artículos según la pregunta de i
 
 #figure(
   image("../images/Figura3.png", width: 5.5in),
-  caption: [Proporción de estudios que proponen marcos de trabajo]
+  caption: [Estudios primarios por pregunta de investigación.]
 ) <grafica-3>
 
 = Resultados
